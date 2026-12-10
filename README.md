@@ -6,7 +6,7 @@ Backrooms-inspired 3D exploration game developed using C++ and OpenGL.
 
 Backrooms의 Poolrooms를 모티브로 제작한 3D 탐험 및 탈출 게임입니다.
 
-컴퓨터그래픽스 수업의 팀 프로젝트에서 개인적으로 담당한 Poolrooms 레벨을 별도의 저장소로 구성하였습니다.
+팀 프로젝트에서 개인적으로 담당한 Poolrooms 레벨을 별도의 저장소로 구성하였습니다.
 
 플레이어는 미끄럼틀을 통해 수영장에 진입하고, 공간을 탐색하며 초콜릿 도넛 튜브를 찾아 탈출해야 합니다.
 
