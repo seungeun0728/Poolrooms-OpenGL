@@ -128,10 +128,11 @@ Poolrooms-OpenGL/
 ## Credits | 프로젝트 정보
 
 - Project: Backrooms – Poolrooms
-- Developer: 이승은
-- Course: Computer Graphics
 - Year: 2026
 - Project Type: Team Project – Individual Contribution
 - Audio Library: Miniaudio
 
 본 저장소는 팀 프로젝트 중 개인 담당 레벨과 모델링 도구를 중심으로 구성되었습니다.
+
+<img width="108" height="67" alt="image" src="https://github.com/user-attachments/assets/3d034a97-50e0-4b55-88ff-58552b674586" />
+
