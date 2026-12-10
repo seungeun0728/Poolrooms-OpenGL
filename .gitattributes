@@ -1,0 +1,2 @@
+miniaudio.h linguist-vendored=true
+*.cpp linguist-language=C++
