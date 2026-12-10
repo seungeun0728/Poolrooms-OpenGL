@@ -1,6 +1,6 @@
 # Technical Documentation
 
-Poolrooms 프로젝트의 주요 컴퓨터그래픽스 기술 및 구현 원리를 정리한 문서입니다.
+Poolrooms 프로젝트의 주요 컴퓨터그래픽 기술 및 구현 원리를 정리한 문서입니다.
 
 ## 1. Surface of Revolution (SOR)
 
