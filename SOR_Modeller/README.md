@@ -49,6 +49,7 @@ SOR(Surface of Revolution)은 2차원 프로파일을 특정 회전축을 기준
 - main.cpp : SOR 모델링 프로그램 소스 코드
 - sor_modeller : 컴파일된 macOS 실행 파일
 
+<img width="1195" height="789" alt="스크린샷 2026-12-10 오후 11 25 59" src="https://github.com/user-attachments/assets/2c217c42-544e-4b8e-a284-3b42fa1f9c59" />
 
 
 
