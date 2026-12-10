@@ -134,5 +134,5 @@ Poolrooms-OpenGL/
 
 본 저장소는 팀 프로젝트 중 개인 담당 레벨과 모델링 도구를 중심으로 구성되었습니다.
 
-<img width="500" height="670" alt="image" src="https://github.com/user-attachments/assets/3d034a97-50e0-4b55-88ff-58552b674586" />
+<img width="1042" height="691" alt="스크린샷 2026-12-10 오후 11 33 54" src="https://github.com/user-attachments/assets/60501f67-d741-4372-8033-37537f722108" />
 
